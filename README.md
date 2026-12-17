@@ -43,7 +43,7 @@ Atualmente atuo há mais de 2 anos em regime **Home Office** como **Especialista
 ### 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fabiobragadev&show_icons=true&theme=transparent&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fabiobragadev&show_icons=true&theme=slateorange&hide_border=true" alt="Estatísticas do GitHub" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabiobragadev&layout=compact&theme=transparent&hide_border=true" alt="Linguagens mais usadas" />
 </p>
 
